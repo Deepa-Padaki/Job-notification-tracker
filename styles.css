@@ -238,6 +238,469 @@ body {
   margin-top: var(--space-3);
 }
 
+/* Filter bar */
+
+.filter-bar {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.filter-bar__row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr 1.2fr 1.2fr;
+  gap: var(--space-2);
+}
+
+.filter-bar__item--wide {
+  grid-column: span 2;
+}
+
+ .filter-bar__footer {
+  margin-top: var(--space-2);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.filter-toggle__label {
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .filter-bar__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Job cards */
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.job-card {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface);
+  padding: var(--space-3);
+}
+
+.job-card__header {
+  margin-bottom: var(--space-2);
+}
+
+.job-card__title {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  margin: 0;
+}
+
+.job-card__company {
+  margin-top: var(--space-1);
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.job-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+  font-size: 14px;
+}
+
+.job-card__meta-item {
+  margin-right: var(--space-2);
+}
+
+.job-card__meta-item--right {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.job-card__posted {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.badge--source {
+  font-size: 12px;
+  height: auto;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.match-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--space-1);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  font-size: 12px;
+}
+
+.match-badge--high {
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.match-badge--medium {
+  border-color: var(--color-warning);
+  color: var(--color-warning);
+}
+
+.match-badge--neutral {
+  border-color: var(--color-border-subtle);
+}
+
+.match-badge--low {
+  border-color: var(--color-border-subtle);
+  opacity: 0.7;
+}
+
+.job-card__status-row {
+  margin-top: var(--space-2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.job-card__status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--space-1);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  font-size: 12px;
+}
+
+.status-pill--neutral {
+  background-color: var(--color-surface);
+}
+
+.status-pill--applied {
+  border-color: #305f92;
+  color: #305f92;
+}
+
+.status-pill--rejected {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.status-pill--selected {
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.status-switch {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  padding: 2px var(--space-1);
+  font-size: 12px;
+  background-color: var(--color-surface);
+  cursor: pointer;
+}
+
+.status-switch--active {
+  border-color: var(--color-accent);
+}
+
+@media (max-width: 720px) {
+  .job-card__meta {
+    flex-direction: column;
+  }
+
+  .job-card__meta-item--right {
+    margin-left: 0;
+  }
+}
+
+/* Modal */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(17, 17, 17, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.modal {
+  max-width: 720px;
+  width: 100%;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--space-3);
+}
+
+.modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.modal__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 20px;
+}
+
+.modal__close {
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal__company {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.modal__meta {
+  font-size: 14px;
+  margin-top: var(--space-1);
+}
+
+.modal__section {
+  margin-top: var(--space-2);
+}
+
+.modal__section-title {
+  margin: 0 0 var(--space-1);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.modal__body-text {
+  margin: 0 0 var(--space-1);
+  font-size: 14px;
+}
+
+.modal__skills {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.modal__skill {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  padding: 4px var(--space-1);
+  font-size: 13px;
+}
+
+/* Settings helper layout */
+
+.settings-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* Dashboard preference banner */
+
+.banner {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--space-2);
+  margin-bottom: var(--space-3);
+  font-size: 14px;
+}
+
+.banner--info {
+  background-color: var(--color-background);
+}
+
+/* Digest layout */
+
+.digest-shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.digest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.digest-container {
+  display: flex;
+  justify-content: center;
+}
+
+.digest-card {
+  max-width: 720px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--space-3);
+}
+
+.digest-card__header {
+  margin-bottom: var(--space-2);
+}
+
+.digest-card__title {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-serif);
+  font-size: 22px;
+}
+
+.digest-card__subtitle {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.digest-card__body {
+  margin-top: var(--space-2);
+}
+
+.digest-jobs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.digest-job {
+  border-top: 1px solid var(--color-border-subtle);
+  padding-top: var(--space-2);
+}
+
+.digest-job:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.digest-job__title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.digest-job__company {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.digest-job__meta {
+  margin-top: 4px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.digest-job__actions {
+  margin-top: var(--space-1);
+}
+
+.digest-card__footer {
+  margin-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+  padding-top: var(--space-2);
+}
+
+.digest-card__note {
+  margin: 0 0 4px;
+  font-size: 13px;
+}
+
+.digest-card__note--muted {
+  opacity: 0.8;
+}
+
+.digest-status {
+  margin-top: var(--space-3);
+}
+
+.digest-status__title {
+  margin: 0 0 var(--space-1);
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.digest-status__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.digest-status__item {
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: var(--space-1);
+}
+
+.digest-status__item:last-child {
+  border-bottom: none;
+}
+
+.digest-status__job {
+  font-size: 14px;
+}
+
+.digest-status__meta {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Toast */
+
+.toast {
+  position: fixed;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface);
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-base);
+  z-index: 30;
+}
+
+.toast--visible {
+  opacity: 1;
+}
+
 /* Cards */
 
 .card {
