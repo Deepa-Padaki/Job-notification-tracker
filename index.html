@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Job Notification App – Design System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Typography -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Bar -->
+      <header class="top-bar">
+        <button class="top-bar__section top-bar__section--left top-bar__home" type="button" data-nav-home>
+          <span class="top-bar__app-name">Job Notification App</span>
+        </button>
+        <div class="top-bar__section top-bar__section--center">
+          <span class="top-bar__progress-label">Step</span>
+          <span class="top-bar__progress-value">1 / 4</span>
+        </div>
+        <div class="top-bar__section top-bar__section--right">
+          <span class="badge badge--soft">Not Started</span>
+        </div>
+      </header>
+
+      <!-- Shared primary navigation -->
+      <nav class="primary-nav" aria-label="Primary">
+        <div class="primary-nav__inner">
+          <button class="primary-nav__toggle" type="button" aria-expanded="false" aria-controls="primary-nav-panel">
+            <span class="primary-nav__toggle-label">Menu</span>
+          </button>
+          <div class="primary-nav__links" id="primary-nav-panel">
+            <a href="#/dashboard" class="primary-nav__link" data-route="/dashboard">Dashboard</a>
+            <a href="#/saved" class="primary-nav__link" data-route="/saved">Saved</a>
+            <a href="#/digest" class="primary-nav__link" data-route="/digest">Digest</a>
+            <a href="#/settings" class="primary-nav__link" data-route="/settings">Settings</a>
+            <a href="#/proof" class="primary-nav__link" data-route="/proof">Proof</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Route shell -->
+      <main class="route-shell">
+        <section class="route-shell__inner text-block">
+          <h1 class="route-shell__title" data-route-title></h1>
+          <p class="route-shell__subtitle" data-route-subtitle></p>
+        </section>
+      </main>
+
+      <!-- Proof Footer -->
+      <footer class="proof-footer">
+        <div class="proof-footer__inner">
+          <div class="proof-footer__label">Proof of progress</div>
+          <ul class="proof-footer__list">
+            <li class="proof-footer__item">
+              <label class="checkbox">
+                <input type="checkbox" disabled />
+                <span class="checkbox__label">UI Built</span>
+              </label>
+            </li>
+            <li class="proof-footer__item">
+              <label class="checkbox">
+                <input type="checkbox" disabled />
+                <span class="checkbox__label">Logic Working</span>
+              </label>
+            </li>
+            <li class="proof-footer__item">
+              <label class="checkbox">
+                <input type="checkbox" disabled />
+                <span class="checkbox__label">Test Passed</span>
+              </label>
+            </li>
+            <li class="proof-footer__item">
+              <label class="checkbox">
+                <input type="checkbox" disabled />
+                <span class="checkbox__label">Deployed</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
+
