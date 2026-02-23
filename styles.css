@@ -234,6 +234,10 @@ body {
   opacity: 0.9;
 }
 
+.route-shell__body {
+  margin-top: var(--space-3);
+}
+
 /* Cards */
 
 .card {
